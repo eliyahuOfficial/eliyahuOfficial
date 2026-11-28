@@ -67,4 +67,4 @@ I came to engineering from business and marketing, which is why my products tend
 
 ---
 
-📫 [LinkedIn](https://www.linkedin.com/in/eliyahuofficial/) · [atarika.co.il](https://atarika.co.il) · [eliyahu.levi.official@gmail.com](mailto:eliyahu.levi.official@gmail.com)
+📫 [LinkedIn](https://www.linkedin.com/in/eliyahuofficial/) · [eliyahu.levi.official@gmail.com](mailto:eliyahu.levi.official@gmail.com)
