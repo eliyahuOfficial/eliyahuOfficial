@@ -61,7 +61,7 @@ A persistent "digital organism" designed with long-term memory of its user, emot
 
 - MBA in Business Management (marketing specialization) · B.A. Business & Marketing
 - Full-Stack Web Developer, HackerU — 535 hours, completed with honors
-- Before engineering: founded and ran a workwear and safety-footwear import business (2009–2023)
+- Before engineering: engaged in international trade in apparel and footwear (2009–2023).
 
 I came to engineering from business and marketing, which is why my products tend to be aimed at a real buyer rather than at a benchmark.
 
